@@ -23,7 +23,7 @@ Use this utility skin to switch your Weather Meter icons between any of 34 diffe
 ![Partly Cloudy](Images/weather-com/30.png)
 ![Partly Cloudy](Images/weather-underground/30.png)
 
-[![Click here to download](https://img.shields.io/github/v/release/SilverAzide/WxIcons?logo=github&label=Click%20here%20to%20download&color=blueviolet&style=for-the-badge)](https://github.com/SilverAzide/WxIcons/releases/download/v8.0.0/WxIcons.-.Gadgets.Patch_8.0.0.rmskin) *(52 MB)*
+[![Click here to download](https://img.shields.io/github/v/release/SilverAzide/WxIcons?logo=github&label=Click%20here%20to%20download&color=blueviolet&style=for-the-badge)](https://github.com/SilverAzide/WxIcons/releases/download/v8.0.0/WxIcons.-.Gadgets.Patch_8.0.0.rmskin) *(93 MB)*
 
 <!-- markdownlint-disable-next-line MD001 -->
 ###### Get help on the Rainmeter forums
@@ -46,17 +46,17 @@ The credits to the original author(s) and to the source files, if known, are lin
 
 ## Requirements
 
-- [Rainmeter 5.0.0.xxxx or later](https://www.rainmeter.net).
+- [Rainmeter 5.0.1.5402 or later](https://www.rainmeter.net).
 - [Gadgets 8.0.0 or later](https://github.com/SilverAzide/Gadgets/#readme). [Download the latest version here](https://github.com/SilverAzide/Gadgets/releases/latest).
 
 ## Attribution
 
 - [Gadgets](https://github.com/SilverAzide/Gadgets/#readme) by [SilverAzide](https://github.com/SilverAzide).
-- All known sources are linked in the skin.
+- All known icon sources are linked in the skin.
 
 ## License
 
 Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/))
 
 ---
-[![GitHub All Releases](https://img.shields.io/github/downloads/SilverAzide/Gadgets/total?logo=github&color=blue&style=for-the-badge)](https://github.com/SilverAzide/Gadgets/releases)
+[![GitHub All Releases](https://img.shields.io/github/downloads/SilverAzide/WxIxons/total?logo=github&color=blue&style=for-the-badge)](https://github.com/SilverAzide/WxIxons/releases)
